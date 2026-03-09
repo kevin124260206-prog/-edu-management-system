@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="refresh" content="3;url=https://bsb.kh.edu.tw/">
+    <title>驗證中</title>
+    <style>
+        body { text-align: center; padding-top: 150px; font-family: sans-serif; background: #f8f9fa; }
+    </style>
+</head>
+<body>
+    <h1 style="color: #1a73e8;">驗證成功</h1>
+    <h2>歡迎使用，<span id="u">訪客</span></h2>
+    <p>正在為您開啟高雄市補習班資訊管理系統...</p>
+    <script>
+        const name = new URLSearchParams(window.location.search).get('username');
+        if(name) document.getElementById('u').innerText = name;
+    </script>
+</body>
+</html>

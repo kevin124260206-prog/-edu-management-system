@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登入 - 補習班系統</title>
+    <style>
+        body { background: #fff; font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .login-card { border: 1px solid #dadce0; padding: 48px 40px; border-radius: 8px; width: 100%; max-width: 450px; text-align: center; }
+        h2 { font-size: 24px; font-weight: 400; margin-bottom: 30px; }
+        input { width: 100%; padding: 13px 15px; margin: 10px 0; border: 1px solid #dadce0; border-radius: 4px; font-size: 16px; box-sizing: border-box; }
+        button { background: #1a73e8; color: white; border: none; padding: 10px 24px; border-radius: 4px; cursor: pointer; font-size: 14px; float: right; margin-top: 20px; }
+        .reg-link { float: left; margin-top: 30px; font-size: 14px; color: #1a73e8; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="login-card">
+        <h2>登入</h2>
+        <form action="welcome.html" method="GET">
+            <input type="text" name="username" placeholder="姓名" required>
+            <input type="password" placeholder="密碼" required>
+            <a href="register.html" class="reg-link">建立帳號</a>
+            <button type="submit">下一步</button>
+        </form>
+    </div>
+</body>
+</html>
